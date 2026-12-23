@@ -1,1 +1,78 @@
-Übersprungen: zu früh (00:36 Uhr Berlin).
+1) Indexmitglieder laden …
+  S&P 500         503 Titel
+  Nasdaq-100     FEHLER: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)
+  DAX              40 Titel
+  MDAX             50 Titel
+  Euro Stoxx 50    50 Titel
+  FTSE 100        100 Titel
+  CAC 40           40 Titel
+  SMI              20 Titel
+  AEX              25 Titel
+  IBEX 35          35 Titel
+  FTSE MIB         40 Titel
+  Hang Seng        85 Titel
+  Nikkei 225      225 Titel
+   1162 Titel insgesamt
+
+2) Kurse abrufen …
+  Kurse 1–150 von 1162 …
+
+1 Failed download:
+['1812.T']: OperationalError('database is locked')
+  Kurse 151–300 von 1162 …
+  Kurse 301–450 von 1162 …
+  Kurse 451–600 von 1162 …
+$ECV.DE: No data found, symbol may be delisted
+
+1 Failed download:
+['ECV.DE']: No data found, symbol may be delisted
+  Kurse 601–750 von 1162 …
+  Kurse 751–900 von 1162 …
+  Kurse 901–1050 von 1162 …
+  Kurse 1051–1162 von 1162 …
+   7 Titel mit ≥10 % Verlust an der Heimatbörse (Vorauswahl)
+
+3) Stammdaten & Marktkapitalisierung …
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+  BBOX.L     Tritax Big Box Ord
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+  CDNS       Cadence Design Systems, Inc.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+  COHR       Coherent Corp.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+  III.L      3i Group Ord
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+  PCT.L      Polar Capital Technology Ord
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+  PSH.L      Pershing Square Holdings, Ltd.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+  SNPS       Synopsys, Inc.
+
+4) WKN ermitteln …
+
+5) Kurse an deutscher Börse (Stuttgart › Frankfurt › München) …
+  Kurse 1–9 von 9 …
+   3 von 3 Titeln mit deutschem Börsenkurs (Stuttgart: 3, Frankfurt: 0, München: 0)
+   1 Titel erfüllen die Schwelle (≥12 % an deutscher Börse, ≥12 % an der Heimatbörse, falls kein deutscher Kurs)
+
+6) Nachrichten der letzten 24 Std. auswerten …
+
+7) Wochenverläufe laden …
+   1 von 1 Verläufen geladen
+
+=== Kursrutsch ≥12 % in 2 Tagen, Marktkap. > 5 Mrd. € (Stand 23.12.2026 22:29) ===
+
+                       Titel    WKN Kurs (€) Intraday 1 Woche Marktkap. (Mrd. €)     Börse Land     Kurszeit                                      News
+Cadence Design Systems, Inc. 873567   260,25   +0,4 % -10,0 %               71,6 Stuttgart  USA 23.12. 21:55 21: Zölle / Handelsstreit 3, Ausverkauf 2
+
+Neu seit letztem Lauf: 0 · angezeigt 1 von 1
+Seite geschrieben: docs/index.html
+Push vorbereitet (/home/runner/work/_temp/push.json), Versand nach Veröffentlichung der Seite.
+Info-Nachricht (nichts Neues) gesendet.
